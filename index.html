@@ -1,84 +1,182 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Find My Time — פרטיות ותנאי שימוש</title>
+<title>Find My Time: Privacy and Terms</title>
+<meta name="description" content="Privacy policy, terms of use and support for the Find My Time iPhone app.">
 <style>
-  :root{--bg:#03070f;--card:#0e1a2c;--border:#1c2c46;--text:#e9eff8;--muted:#92a3bb;--accent:#2dd4a0;}
+  :root{
+    --bg:#f4f4f5;--surface:#ffffff;--line:rgba(0,0,0,.08);
+    --text:#18181a;--text-2:#5c5c63;--muted:#76767d;--accent:#05774f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#141415;--surface:#19191b;--line:rgba(255,255,255,.08);
+      --text:#ededed;--text-2:#a1a1a6;--muted:#85858b;--accent:#34d399;
+    }
+  }
   *{box-sizing:border-box}
-  body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Heebo",Segoe UI,Arial,sans-serif;line-height:1.7;direction:rtl}
-  .wrap{max-width:720px;margin:0 auto;padding:40px 20px 100px}
-  h1{font-size:28px;font-weight:800;margin:0 0 4px}
-  .updated{color:var(--muted);font-size:14px;margin-bottom:32px}
-  h2{font-size:20px;font-weight:700;margin:40px 0 10px;border-top:1px solid var(--border);padding-top:24px}
-  h2:first-of-type{border-top:none;padding-top:0}
-  p,li{color:var(--muted);font-size:15px}
-  table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px}
-  th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--border);color:var(--muted)}
-  th{color:var(--text)}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.65 -apple-system,BlinkMacSystemFont,"SF Pro Text","Heebo","Segoe UI",Arial,sans-serif}
+  .wrap{max-width:720px;margin:0 auto;padding:48px 20px 96px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:32px}
+  header svg{flex:none}
+  header strong{font-size:18px;font-weight:600}
+  nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+  nav a{padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);
+    color:var(--text);text-decoration:none;font-size:14px}
+  nav a:hover,nav a:focus-visible{border-color:var(--accent);outline:none}
+  section{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:28px 24px;margin-bottom:24px}
+  h1{font-size:26px;font-weight:600;margin:0 0 4px;text-wrap:balance}
+  .updated{color:var(--muted);font-size:14px;margin-bottom:24px}
+  h2{font-size:17px;font-weight:600;margin:28px 0 8px}
+  p,li{color:var(--text-2);margin:0 0 10px}
+  ul{padding-inline-start:20px;margin:0 0 10px}
+  li strong,p strong{color:var(--text);font-weight:600}
   a{color:var(--accent)}
-  .nav{display:flex;gap:16px;margin-bottom:30px}
-  .nav a{font-weight:700}
-  strong{color:var(--text)}
+  [dir="rtl"]{font-family:"Heebo",-apple-system,"Segoe UI",Arial,sans-serif}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div dir="ltr" style="text-align:left;margin-bottom:48px">
-    <h1>Find My Time - Privacy &amp; Support</h1>
-    <p><strong>Privacy summary:</strong> Find My Time does not collect any data about you. There is no account, no server, no analytics and no tracking. Your plans, tasks and history stay on your device (optionally synced between your own devices through your personal iCloud, never through us). The Screen Time permission is used only to block the apps you choose, entirely on your device. Subscriptions are handled by Apple; we never see payment details. Deleting the app deletes all local data.</p>
-    <p><strong>Support:</strong> <a href="mailto:support@refaelalbo.co.il">support@refaelalbo.co.il</a></p>
-    <p>The full policy and terms of use below are in Hebrew.</p>
-  </div>
-  <div class="nav"><a href="#privacy">מדיניות פרטיות</a><a href="#terms">תנאי שימוש</a></div>
+  <header>
+    <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+      <circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="1.5"/>
+      <path d="M18 4 A14 14 0 0 1 32 18" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/>
+    </svg>
+    <strong>Find My Time</strong>
+  </header>
 
-  <h1 id="privacy">מדיניות פרטיות — Find My Time</h1>
-  <div class="updated">עדכון אחרון: 31 באוגוסט 2026</div>
-  <p><strong>Find My Time לא אוספת עליך שום מידע.</strong> אין הרשמה, אין שרת, אין אנליטיקס, אין מעקב. כל הנתונים שלך נשמרים אך ורק על המכשיר שלך, ובאופן אופציונלי מסונכרנים בין המכשירים שלך דרך ה-iCloud האישי שלך — בלי לעבור דרכנו.</p>
+  <nav>
+    <a href="#privacy">Privacy</a>
+    <a href="#terms">Terms</a>
+    <a href="#support">Support</a>
+    <a href="#he" lang="he">עברית</a>
+  </nav>
 
-  <h2>מה האפליקציה ניגשת אליו, ולמה</h2>
-  <table>
-    <tr><th>הרשאה</th><th>לשם מה</th><th>לאן זה הולך</th></tr>
-    <tr><td>זמן מסך</td><td>להציג ולהפעיל חסימות</td><td>נשאר על המכשיר בלבד</td></tr>
-    <tr><td>התראות</td><td>תזכורות ותכנון</td><td>נשלח מקומית</td></tr>
-    <tr><td>יומן (אופציונלי)</td><td>ייבוא פגישות כמשימות</td><td>נקרא פעם אחת, לא נשמר בשרת</td></tr>
-    <tr><td>iCloud (אופציונלי)</td><td>סנכרון בין מכשירים</td><td>בחשבון הפרטי שלך בלבד</td></tr>
-    <tr><td>רכישות</td><td>ניהול מנוי Pro</td><td>מטופל ע"י Apple בלבד</td></tr>
-  </table>
+  <section id="privacy">
+    <h1>Privacy Policy</h1>
+    <div class="updated">Last updated: December 6, 2026</div>
+    <p><strong>In short: Find My Time collects no information about you.</strong> No sign-up, no server, no analytics, no tracking. Your plans, tasks and history stay on your device. If you choose, they sync between your own devices through your private iCloud, without passing through us.</p>
 
-  <h2>מה אנחנו לא עושים</h2>
-  <p>לא אוספים שם, אימייל, מיקום או מזהה אישי. לא משתמשים באנליטיקס או מעקב פרסומי. אין לנו שרת לשלוח אליו נתונים. לא משתפים מידע עם צד שלישי, כי אין לנו מידע לשתף.</p>
+    <h2>What the app uses, and why</h2>
+    <ul>
+      <li><strong>Screen Time:</strong> so you can choose which apps to block and when. Your choice stays on the device, and we can't see which apps you have installed.</li>
+      <li><strong>Notifications:</strong> task reminders, a morning summary and an evening planning reminder, sent by the device itself.</li>
+      <li><strong>Calendar (optional):</strong> to import events as tasks. It is read only during the import and never stored by us.</li>
+      <li><strong>iCloud (optional):</strong> sync between your devices. The data stays in your iCloud account, and we have no access to it.</li>
+      <li><strong>Purchases:</strong> the Pro subscription is handled entirely by Apple. We never see payment details.</li>
+      <li><strong>Parent Mode:</strong> the parent code is stored only on the device, encrypted, and never sent anywhere.</li>
+    </ul>
 
-  <h2>מחיקת נתונים</h2>
-  <p>מחיקת האפליקציה מוחקת את כל הנתונים המקומיים. סנכרון iCloud ניתן למחיקה גם דרך הגדרות ← [שם המשתמש] ← iCloud ← ניהול אחסון.</p>
+    <h2>What we don't do</h2>
+    <p>We don't collect your name, email, location or any personal identifier. We don't use analytics or ad tracking. We don't send data to a server, because we don't have one. We don't share information with anyone, because we have none to share.</p>
 
-  <h2>שינויים</h2>
-  <p>שינוי מהותי במדיניות יעודכן בעמוד הזה ויוצג בתוך האפליקציה מראש.</p>
+    <h2>Children</h2>
+    <p>When the app runs on a child's device in Parent Mode, no information about the child is collected either. Settings stay on the device and in the family's iCloud account.</p>
 
-  <h2>יצירת קשר</h2>
-  <p><a href="mailto:support@refaelalbo.co.il">support@refaelalbo.co.il</a></p>
+    <h2>Deleting your data</h2>
+    <p>Deleting the app deletes everything on the device. If you turned on iCloud sync, you can delete that too in Settings → [your name] → iCloud → Manage Storage.</p>
 
-  <h1 id="terms" style="margin-top:60px">תנאי שימוש — Find My Time</h1>
-  <div class="updated">עדכון אחרון: 31 באוגוסט 2026</div>
+    <h2>Changes</h2>
+    <p>If this policy changes materially, we'll update this page and tell you in the app before the change takes effect.</p>
+  </section>
 
-  <h2>מה האפליקציה עושה</h2>
-  <p>Find My Time עוזרת לתכנן את היום ולחסום אפליקציות מוסחות בזמנים שבחרת, דרך טכנולוגיית Screen Time הרשמית של Apple. ברגע שתוכנית יומית ננעלת — אין דרך לערוך או לבטל אותה מתוך האפליקציה. זו התכונה המרכזית, לא באג.</p>
+  <section id="terms">
+    <h1>Terms of Use</h1>
+    <div class="updated">Last updated: December 6, 2026</div>
 
-  <h2>אחריות המשתמש</h2>
-  <p><strong>הנעילה בלתי הפיכה בכוונה</strong> — ודא שהתוכנית נכונה לפני נעילה. אנחנו לא מבטלים נעילות. החסימה מסתמכת על הרשאת Screen Time; הסרתה בהגדרות המכשיר עוקפת את החסימה, ואיננו מנסים למנוע זאת ברמת המערכת. האפליקציה מיועדת לשימוש אישי בלבד, ואינה כלי בקרת הורים.</p>
+    <h2>What the app does</h2>
+    <p>Find My Time helps you plan your day and block apps at the times you choose, using Apple's Screen Time. Once a day plan is locked, it can't be edited or cancelled from inside the app. That's on purpose, and it's what the service is for.</p>
 
-  <h2>מנוי Pro</h2>
-  <p>מנוי חודשי/שנתי מתחדש אוטומטית דרך חשבון ה-App Store שלך במחיר המוצג בזמן הרכישה. המנוי השנתי כולל 3 ימי ניסיון חינם. ביטול וניהול מנוי נעשים דרך הגדרות ← [שם המשתמש] ← מנויים — לא דרך האפליקציה. שינוי מחיר לא יחול על מנוי פעיל עד לחידוש הבא.</p>
+    <h2>Your responsibility</h2>
+    <ul>
+      <li>Locking is irreversible. Before you lock a day, make sure it's right. We can't undo a lock for you.</li>
+      <li>Blocking relies on the Screen Time permission you grant. For personal use, removing that permission in Settings ends the blocking, and the app doesn't try to stop that.</li>
+      <li>In Parent Mode the permission is granted with the parent's Apple ID, and only the parent can remove it. The parent is responsible for the settings they choose for the child and for keeping the code private.</li>
+    </ul>
 
-  <h2>קניין רוחני</h2>
-  <p>האפליקציה, העיצוב והקוד שייכים ל-Find My Time. הנתונים שיצרת (משימות, תוכניות) שייכים לך בלבד.</p>
+    <h2>Pro subscription</h2>
+    <ul>
+      <li>Monthly and yearly plans are charged to your Apple Account and renew automatically at the price shown at purchase, unless cancelled at least 24 hours before the end of the period.</li>
+      <li>If a free trial is offered, cancelling before it ends means you won't be charged.</li>
+      <li>Cancel, manage the subscription or request a refund in Apple's settings: Settings → [your name] → Subscriptions.</li>
+      <li>Prices may change. A change won't apply to an active subscription until its next renewal.</li>
+    </ul>
 
-  <h2>הגבלת אחריות</h2>
-  <p>השירות מסופק כפי שהוא. איננו אחראים לנזק ישיר או עקיף הנובע משימוש באפליקציה, לרבות פספוס אירוע עקב חסימה שנעלת בעצמך.</p>
+    <h2>Intellectual property</h2>
+    <p>The app, its design and code belong to Find My Time. What you create in it (tasks and plans) belongs to you.</p>
 
-  <h2>יצירת קשר</h2>
-  <p><a href="mailto:support@refaelalbo.co.il">support@refaelalbo.co.il</a></p>
+    <h2>Limitation of liability</h2>
+    <p>The service is provided as is. We aren't liable for direct or indirect damage from using the app, including missing something because of a block you locked yourself.</p>
+
+    <h2>Changes</h2>
+    <p>If these terms change materially, we'll update this page and tell you in the app.</p>
+  </section>
+
+  <section id="support">
+    <h1>Support</h1>
+    <p>Questions, a bug or a refund question: <a href="mailto:support@refaelalbo.co.il">support@refaelalbo.co.il</a></p>
+  </section>
+
+  <section id="he" lang="he" dir="rtl">
+    <h1>מדיניות פרטיות</h1>
+    <div class="updated">עדכון אחרון: 6 בדצמבר 2026</div>
+    <p><strong>בקצרה: Find My Time לא אוספת עליך שום מידע.</strong> אין הרשמה, אין שרת, אין אנליטיקס ואין מעקב. התוכניות, המשימות וההיסטוריה שלך נשמרות רק על המכשיר שלך. אם תרצה, הן מסתנכרנות בין המכשירים שלך דרך ה-iCloud הפרטי שלך, בלי לעבור דרכנו.</p>
+
+    <h2>למה האפליקציה ניגשת, ולמה</h2>
+    <ul>
+      <li><strong>זמן מסך:</strong> כדי שתבחר אילו אפליקציות לחסום ומתי. הבחירה נשארת על המכשיר, ואנחנו לא רואים אילו אפליקציות מותקנות אצלך.</li>
+      <li><strong>התראות:</strong> תזכורות למשימות, סיכום בוקר ותזכורת ערב לתכנון. נשלחות מהמכשיר עצמו.</li>
+      <li><strong>יומן (לא חובה):</strong> כדי לייבא פגישות כמשימות. היומן נקרא רק בזמן הייבוא ולא נשמר אצלנו.</li>
+      <li><strong>iCloud (לא חובה):</strong> סנכרון בין המכשירים שלך. המידע נשאר בחשבון ה-iCloud שלך, ואין לנו גישה אליו.</li>
+      <li><strong>רכישות:</strong> מנוי Pro מנוהל כולו על ידי Apple. אנחנו לא רואים פרטי תשלום.</li>
+      <li><strong>מצב הורה:</strong> קוד ההורה נשמר על המכשיר בלבד, מוצפן, ולא נשלח לשום מקום.</li>
+    </ul>
+
+    <h2>מה אנחנו לא עושים</h2>
+    <p>לא אוספים שם, אימייל, מיקום או כל מזהה אישי. לא משתמשים באנליטיקס או במעקב פרסומי. לא שולחים נתונים לשרת, כי אין לנו שרת. לא משתפים מידע עם אף אחד, כי אין לנו מידע לשתף.</p>
+
+    <h2>ילדים</h2>
+    <p>כשהאפליקציה מותקנת על מכשיר של ילד במצב הורה, גם אז לא נאסף עליו שום מידע. ההגדרות נשארות על המכשיר ובחשבון ה-iCloud של המשפחה.</p>
+
+    <h2>מחיקת נתונים</h2>
+    <p>מחיקת האפליקציה מוחקת את כל הנתונים שעל המכשיר. אם הפעלת סנכרון iCloud, אפשר למחוק גם משם: הגדרות ← [השם שלך] ← iCloud ← ניהול אחסון.</p>
+
+    <h2>שינויים</h2>
+    <p>אם המדיניות תשתנה באופן מהותי, נעדכן את העמוד הזה ונודיע בתוך האפליקציה לפני שהשינוי ייכנס לתוקף.</p>
+
+    <h1 style="margin-top:40px">תנאי שימוש</h1>
+    <div class="updated">עדכון אחרון: 6 בדצמבר 2026</div>
+
+    <h2>מה האפליקציה עושה</h2>
+    <p>Find My Time עוזרת לך לתכנן את היום ולחסום אפליקציות בזמנים שבחרת, בעזרת Screen Time של Apple. ברגע שתוכנית יומית ננעלת, אי אפשר לערוך או לבטל אותה מתוך האפליקציה. זה בכוונה, וזה מה שהשירות נותן.</p>
+
+    <h2>על אחריותך</h2>
+    <ul>
+      <li>הנעילה לא הפיכה. לפני שאתה נועל יום, תוודא שהוא נכון. אנחנו לא יכולים לבטל נעילה בשבילך.</li>
+      <li>החסימה נשענת על הרשאת Screen Time שנתת. בשימוש אישי, הסרת ההרשאה בהגדרות המכשיר מבטלת את החסימה, והאפליקציה לא מנסה למנוע את זה.</li>
+      <li>במצב הורה ההרשאה ניתנת עם ה-Apple ID של ההורה, ורק ההורה יכול להסיר אותה. ההורה אחראי להגדרות שהוא קובע לילד ולשמירת הקוד בסוד.</li>
+    </ul>
+
+    <h2>מנוי Pro</h2>
+    <ul>
+      <li>המנוי החודשי והשנתי מחויבים בחשבון Apple שלך ומתחדשים אוטומטית במחיר שמוצג ברכישה, אלא אם מבטלים לפחות 24 שעות לפני סוף התקופה.</li>
+      <li>אם מוצעת תקופת ניסיון חינם, ביטול לפני שהיא מסתיימת מונע חיוב.</li>
+      <li>ביטול, ניהול המנוי או בקשת החזר נעשים בהגדרות של Apple: הגדרות ← [השם שלך] ← מנויים.</li>
+      <li>מחירים יכולים להשתנות. שינוי לא יחול על מנוי פעיל עד החידוש הבא.</li>
+    </ul>
+
+    <h2>קניין רוחני</h2>
+    <p>האפליקציה, העיצוב והקוד שייכים ל-Find My Time. מה שאתה יוצר בה (משימות ותוכניות) שייך לך.</p>
+
+    <h2>הגבלת אחריות</h2>
+    <p>השירות ניתן כמו שהוא. איננו אחראים לנזק ישיר או עקיף מהשימוש באפליקציה, כולל פספוס של משהו בגלל חסימה שנעלת בעצמך.</p>
+
+    <h2>יצירת קשר</h2>
+    <p><a href="mailto:support@refaelalbo.co.il">support@refaelalbo.co.il</a></p>
+  </section>
 </div>
 </body>
 </html>
