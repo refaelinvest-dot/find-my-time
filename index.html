@@ -57,8 +57,8 @@
 
   <section id="privacy">
     <h1>Privacy Policy</h1>
-    <div class="updated">Last updated: December 15, 2026</div>
-    <p><strong>In short: Find My Time collects no personal information about you.</strong> No sign-up, no analytics, no tracking. Your plans, tasks, history and what you write to the assistant are stored and processed only on your device. If you choose, they sync between your own devices through your private iCloud, without passing through us.</p>
+    <div class="updated">Last updated: December 20, 2026</div>
+    <p><strong>In short: Find My Time collects no personal information about you.</strong> No sign-up, no analytics, no tracking. Your plans, tasks, history and what you write to the assistant are stored and processed only on your device. If you choose, they sync between your own devices through your private iCloud, without passing through us. The one exception is Remote Parent Mode: if a parent links their phone to a child's phone, rules and reports pass between them through our server, as described below.</p>
 
     <h2>What the app uses, and why</h2>
     <ul>
@@ -67,7 +67,7 @@
       <li><strong>Calendar (optional):</strong> to import events as tasks. It is read only during the import and never stored by us.</li>
       <li><strong>iCloud (optional):</strong> sync between your devices. The data stays in your iCloud account, and we have no access to it.</li>
       <li><strong>Purchases:</strong> the Pro subscription is handled entirely by Apple. We never see payment details.</li>
-      <li><strong>Parent Mode:</strong> the parent code is stored only on the device, encrypted, and never sent anywhere.</li>
+      <li><strong>Parent Mode:</strong> the parent code is stored only on the device, encrypted, and never sent anywhere. If the parent links their phone, only the rules and reports listed under "Remote Parent Mode" pass between them.</li>
       <li><strong>Content filter:</strong> uses Apple's on-device website filter. We can't see which sites you open.</li>
       <li><strong>The assistant:</strong> planning happens on the device. What you write to it is never sent to us or anyone else.</li>
     </ul>
@@ -78,11 +78,24 @@
       <li><strong>Usage access:</strong> used to count today's minutes in each app for time budgets, and to show which apps take most of your time and your 7-day screen time trend. The numbers are calculated and kept on your phone only.</li>
       <li><strong>Device admin (Parent Mode only):</strong> turned on by the parent so the app can't be uninstalled without the parent code. It is not used to wipe, lock or monitor the device, and it is turned off when Parent Mode is turned off.</li>
       <li><strong>Calendar (optional):</strong> read once on your phone when you import events as tasks.</li>
-      <li><strong>Backup:</strong> Find My Time has no server of its own. If Android backup is on, your plans and settings are included in your own Google backup (and the free-lock counter in Google's Block Store), under Google's terms. We have no access to it. The parent code (stored only as a hash), its lockout and the cached subscription status are never backed up or transferred to a new device.</li>
+      <li><strong>Backup:</strong> your plans and settings never go through our server. If Android backup is on, your plans and settings are included in your own Google backup (and the free-lock counter in Google's Block Store), under Google's terms. We have no access to it. The parent code (stored only as a hash), its lockout and the cached subscription status are never backed up or transferred to a new device.</li>
       <li><strong>Purchases:</strong> the Pro subscription is handled by Google Play. We never see payment details.</li>
       <li><strong>Content filter (only if you turn it on):</strong> works as a local VPN that handles only website names (DNS), not your browsing content. Site names are looked up through Cloudflare for Families (1.1.1.3), which blocks adult and malicious sites, and safe search is turned on for Google, Bing, DuckDuckGo and YouTube. Page content, messages and passwords don't go through it. We don't see or store which sites you visit. Cloudflare commits not to sell this data and to delete logs within 25 hours.</li>
       <li><strong>Full protection (Parent Mode, optional):</strong> the app is set as the device owner to block safe mode, factory reset and network setting changes. It can be removed with the parent code.</li>
       <li>No analytics, no crash reporting service and no account.</li>
+    </ul>
+
+    <h2>Remote Parent Mode (optional)</h2>
+    <p>If a parent links their phone to a child's phone with a one-time code or QR, our server (fmt-family.refaelalbo.co.il) passes between them:</p>
+    <ul>
+      <li><strong>Parent → child:</strong> the rules (time allowed per group, app or site, and blocked hours) and commands such as "lock now" or "one more hour, then close".</li>
+      <li><strong>Child → parent:</strong> whether protections are on (Screen Time access, the accessibility service, device admin), app and OS version, battery level, when the device last reported, today's minutes in each limited group, and attempts to turn off a protection, remove the app or change the clock.</li>
+      <li><strong>Android only:</strong> the list of installed apps (name and package), so the parent can choose what to block.</li>
+      <li><strong>iPhone:</strong> Apple doesn't let us know which apps are installed. Only the name the parent gave each group and how many items it holds are sent.</li>
+      <li><strong>Never sent:</strong> real names, email, phone number, location, message content, which websites were opened, tasks and plans, or what is written to the assistant. The parent code stays on the device.</li>
+      <li><strong>Identity:</strong> each device gets a random ID and its own access key; the server stores only a hash of the key. Devices are linked as a "family", not to any person or Apple or Google account.</li>
+      <li><strong>Retention:</strong> pairing codes are deleted after 10 minutes, commands after a week, and only the latest 300 events per child are kept. Current status is kept while the devices stay linked.</li>
+      <li><strong>Who sees it:</strong> only the parents' devices in the same family. We don't use it for anything else, sell it or share it. The server runs on Cloudflare.</li>
     </ul>
 
     <h2>Ads (free version only, iPhone and Android)</h2>
@@ -95,13 +108,13 @@
     </ul>
 
     <h2>What we don't do</h2>
-    <p>We don't collect your name, email, location or any personal identifier. We don't use analytics or ad tracking, and we don't sell data. We don't share personal information with anyone, because we have none.</p>
+    <p>We don't collect your name, email, location or any personal identifier. We don't use analytics or ad tracking, and we don't sell data. We don't share personal information with anyone. The only data that passes through our server about a person is the Remote Parent Mode data above, and only between the devices of one family.</p>
 
     <h2>Children</h2>
-    <p>When the app runs on a child's device in Parent Mode, no information about the child is collected either. Settings stay on the device and in the family's iCloud account.</p>
+    <p>In local Parent Mode, without linking to a parent's phone, no information about the child is collected, and settings stay on the device and in the family's iCloud account. In Remote Parent Mode, the parent turns it on and gives consent, and only the data listed under "Remote Parent Mode" passes, only to the parents of that family. We never contact the child, show them targeted ads or build a profile of them.</p>
 
     <h2>Deleting your data</h2>
-    <p>Deleting the app deletes everything on the device. If you turned on iCloud sync, you can delete that too in Settings → [your name] → iCloud → Manage Storage.</p>
+    <p>Deleting the app deletes everything on the device. If you turned on iCloud sync, you can delete that too in Settings → [your name] → iCloud → Manage Storage. In Remote Parent Mode, unlinking a child deletes everything about it from our server, and when the last parent removes themselves the whole family is deleted. You can also ask us to delete it by email.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes materially, we'll update this page and tell you in the app before the change takes effect.</p>
@@ -149,8 +162,8 @@
 
   <section id="he" lang="he" dir="rtl">
     <h1>מדיניות פרטיות</h1>
-    <div class="updated">עדכון אחרון: 15 בדצמבר 2026</div>
-    <p><strong>בקצרה: Find My Time לא אוספת עליך שום מידע אישי.</strong> אין הרשמה, אין אנליטיקס ואין מעקב. התוכניות, המשימות, ההיסטוריה ומה שאתה כותב לעוזר נשמרים ומעובדים רק על המכשיר שלך. אם תרצה, הן מסתנכרנות בין המכשירים שלך דרך ה-iCloud הפרטי שלך, בלי לעבור דרכנו.</p>
+    <div class="updated">עדכון אחרון: 20 בדצמבר 2026</div>
+    <p><strong>בקצרה: Find My Time לא אוספת עליך שום מידע אישי.</strong> אין הרשמה, אין אנליטיקס ואין מעקב. התוכניות, המשימות, ההיסטוריה ומה שאתה כותב לעוזר נשמרים ומעובדים רק על המכשיר שלך. אם תרצה, הן מסתנכרנות בין המכשירים שלך דרך ה-iCloud הפרטי שלך, בלי לעבור דרכנו. היוצא מן הכלל היחיד הוא מצב הורה מרחוק: אם הורה מחבר את הטלפון שלו לטלפון של ילד, הכללים והדיווחים עוברים ביניהם דרך השרת שלנו, כמו שמפורט למטה.</p>
 
     <h2>למה האפליקציה ניגשת, ולמה</h2>
     <ul>
@@ -159,7 +172,7 @@
       <li><strong>יומן (לא חובה):</strong> כדי לייבא פגישות כמשימות. היומן נקרא רק בזמן הייבוא ולא נשמר אצלנו.</li>
       <li><strong>iCloud (לא חובה):</strong> סנכרון בין המכשירים שלך. המידע נשאר בחשבון ה-iCloud שלך, ואין לנו גישה אליו.</li>
       <li><strong>רכישות:</strong> מנוי Pro מנוהל כולו על ידי Apple. אנחנו לא רואים פרטי תשלום.</li>
-      <li><strong>מצב הורה:</strong> קוד ההורה נשמר על המכשיר בלבד, מוצפן, ולא נשלח לשום מקום.</li>
+      <li><strong>מצב הורה:</strong> קוד ההורה נשמר על המכשיר בלבד, מוצפן, ולא נשלח לשום מקום. אם ההורה מחבר את הטלפון שלו, עוברים ביניהם רק הכללים והדיווחים שמפורטים בסעיף "מצב הורה מרחוק".</li>
       <li><strong>סינון תוכן:</strong> משתמש במסנן האתרים של Apple שפועל על המכשיר. אנחנו לא רואים אילו אתרים פתחת.</li>
       <li><strong>העוזר:</strong> התכנון נעשה על המכשיר. מה שכתבת לעוזר לא נשלח אלינו ולא לאף אחד אחר.</li>
     </ul>
@@ -170,11 +183,24 @@
       <li><strong>גישה לנתוני שימוש:</strong> כדי לספור כמה דקות השתמשת היום בכל אפליקציה בשביל תקציבי זמן, ולהראות אילו אפליקציות לוקחות לך הכי הרבה זמן ואת מגמת זמן המסך ב-7 הימים האחרונים. החישוב נעשה ונשמר רק בטלפון.</li>
       <li><strong>מנהל מכשיר (רק במצב הורה):</strong> ההורה מפעיל אותו כדי שאי אפשר יהיה להסיר את האפליקציה בלי קוד ההורה. הוא לא משמש למחיקה, לנעילה או למעקב אחרי המכשיר, והוא כבה כשמכבים את מצב הורה.</li>
       <li><strong>יומן (לא חובה):</strong> נקרא פעם אחת בטלפון כשמייבאים פגישות כמשימות.</li>
-      <li><strong>גיבוי:</strong> ל-Find My Time אין שרת משלה. אם גיבוי אנדרואיד מופעל, התוכניות וההגדרות נכללות בגיבוי Google שלך (ומונה הנעילות החינמיות ב-Block Store של Google), לפי התנאים של Google. אין לנו גישה אליו. קוד ההורה (שנשמר רק כגיבוב), נעילת הקוד וסטטוס המנוי השמור לא נכללים בגיבוי ולא עוברים למכשיר חדש.</li>
+      <li><strong>גיבוי:</strong> התוכניות וההגדרות לא עוברות דרך השרת שלנו. אם גיבוי אנדרואיד מופעל, התוכניות וההגדרות נכללות בגיבוי Google שלך (ומונה הנעילות החינמיות ב-Block Store של Google), לפי התנאים של Google. אין לנו גישה אליו. קוד ההורה (שנשמר רק כגיבוב), נעילת הקוד וסטטוס המנוי השמור לא נכללים בגיבוי ולא עוברים למכשיר חדש.</li>
       <li><strong>רכישות:</strong> מנוי Pro מנוהל על ידי Google Play. אנחנו לא רואים פרטי תשלום.</li>
       <li><strong>סינון תוכן (רק אם הפעלת אותו):</strong> עובד כ-VPN מקומי שמטפל רק בשמות אתרים (DNS), לא בתוכן הגלישה. שמות האתרים נבדקים דרך Cloudflare for Families (1.1.1.3), שחוסם אתרים למבוגרים ואתרים זדוניים, ובחיפוש של Google, Bing, DuckDuckGo וב-YouTube מופעל מצב בטוח. תוכן הדפים, ההודעות והסיסמאות לא עוברים דרכו. אנחנו לא רואים ולא שומרים אילו אתרים ביקרת. Cloudflare מתחייבת לא למכור את המידע ולמחוק לוגים תוך 25 שעות.</li>
       <li><strong>הגנה מלאה (מצב הורה, לא חובה):</strong> האפליקציה מוגדרת כמנהלת המכשיר כדי לחסום מצב בטוח, איפוס ושינוי הגדרות רשת. אפשר להסיר את זה עם קוד ההורה.</li>
       <li>אין אנליטיקס, אין שירות דיווח קריסות ואין חשבון.</li>
+    </ul>
+
+    <h2>מצב הורה מרחוק (לא חובה)</h2>
+    <p>אם הורה מחבר את הטלפון שלו לטלפון של ילד, בקוד חד-פעמי או ב-QR, השרת שלנו (fmt-family.refaelalbo.co.il) מעביר ביניהם:</p>
+    <ul>
+      <li><strong>מההורה לילד:</strong> הכללים (כמה זמן מותר לכל קבוצה, אפליקציה או אתר, ובאילו שעות) ופקודות כמו "לנעול עכשיו" או "עוד שעה ואז נסגר".</li>
+      <li><strong>מהילד להורה:</strong> האם ההגנות פעילות (הרשאת זמן מסך, שירות הנגישות, מנהל המכשיר), גרסת האפליקציה והמערכת, אחוז הסוללה, ומתי המכשיר דיווח לאחרונה. כמה דקות שימוש היו היום בכל קבוצה שההורה הגביל. ניסיונות לכבות הגנה, להסיר את האפליקציה או לשנות את השעון.</li>
+      <li><strong>באנדרואיד בלבד:</strong> רשימת האפליקציות שמותקנות בטלפון של הילד (שם וחבילה), כדי שההורה יוכל לבחור מה לחסום.</li>
+      <li><strong>באייפון:</strong> Apple לא מאפשרת לנו לדעת אילו אפליקציות מותקנות. עוברים רק השם שההורה נתן לכל קבוצה ומספר הפריטים בה.</li>
+      <li><strong>מה לא עובר:</strong> שם אמיתי, אימייל, מספר טלפון, מיקום, תוכן הודעות, אילו אתרים נפתחו, המשימות והתוכניות, ומה שנכתב לעוזר. קוד ההורה נשאר על המכשיר ולא נשלח.</li>
+      <li><strong>זיהוי:</strong> כל מכשיר מקבל מזהה אקראי ומפתח גישה משלו. השרת שומר רק את הגיבוב (hash) של המפתח. המכשירים מקושרים זה לזה כ"משפחה", בלי קשר לזהות או לחשבון Apple או Google.</li>
+      <li><strong>כמה זמן נשמר:</strong> קוד צימוד נמחק אחרי 10 דקות. פקודות נמחקות אחרי שבוע. נשמרים 300 האירועים האחרונים לכל ילד. המצב הנוכחי נשמר כל עוד המכשירים מחוברים.</li>
+      <li><strong>מי רואה:</strong> רק המכשירים של ההורים באותה משפחה. אנחנו לא משתמשים במידע לשום מטרה אחרת, לא מוכרים אותו ולא משתפים אותו. השרת רץ על Cloudflare.</li>
     </ul>
 
     <h2>פרסומות (רק בגרסה החינמית, באייפון ובאנדרואיד)</h2>
@@ -187,13 +213,13 @@
     </ul>
 
     <h2>מה אנחנו לא עושים</h2>
-    <p>לא אוספים שם, אימייל, מיקום או כל מזהה אישי. לא משתמשים באנליטיקס או במעקב פרסומי, ולא מוכרים מידע. לא משתפים מידע אישי עם אף אחד, כי אין לנו מידע כזה.</p>
+    <p>לא אוספים שם, אימייל, מיקום או כל מזהה אישי. לא משתמשים באנליטיקס או במעקב פרסומי, ולא מוכרים מידע. לא משתפים מידע אישי עם אף אחד. המידע היחיד שעובר דרך השרת שלנו על אדם הוא המידע של מצב הורה מרחוק שמפורט למעלה, ורק בין המכשירים של משפחה אחת.</p>
 
     <h2>ילדים</h2>
-    <p>כשהאפליקציה מותקנת על מכשיר של ילד במצב הורה, גם אז לא נאסף עליו שום מידע. ההגדרות נשארות על המכשיר ובחשבון ה-iCloud של המשפחה.</p>
+    <p>במצב הורה מקומי, בלי חיבור לטלפון של ההורה, לא נאסף שום מידע על הילד, וההגדרות נשארות על המכשיר ובחשבון ה-iCloud של המשפחה. במצב הורה מרחוק, ההורה הוא שמפעיל אותו ונותן את ההסכמה, ועוברים רק הנתונים שבסעיף "מצב הורה מרחוק" ורק להורים של אותה משפחה. אנחנו לא פונים לילד, לא מציגים לו פרסומות מותאמות ולא בונים עליו פרופיל.</p>
 
     <h2>מחיקת נתונים</h2>
-    <p>מחיקת האפליקציה מוחקת את כל הנתונים שעל המכשיר. אם הפעלת סנכרון iCloud, אפשר למחוק גם משם: הגדרות ← [השם שלך] ← iCloud ← ניהול אחסון.</p>
+    <p>מחיקת האפליקציה מוחקת את כל הנתונים שעל המכשיר. אם הפעלת סנכרון iCloud, אפשר למחוק גם משם: הגדרות ← [השם שלך] ← iCloud ← ניהול אחסון. במצב הורה מרחוק, ניתוק ילד מוחק מהשרת את כל המידע עליו, וכשההורה האחרון מוחק את עצמו נמחקת כל המשפחה. אפשר גם לבקש מחיקה במייל.</p>
 
     <h2>שינויים</h2>
     <p>אם המדיניות תשתנה באופן מהותי, נעדכן את העמוד הזה ונודיע בתוך האפליקציה לפני שהשינוי ייכנס לתוקף.</p>
