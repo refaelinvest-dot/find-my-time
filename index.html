@@ -65,6 +65,8 @@
       <li><strong>Screen Time:</strong> so you can choose which apps to block and when. Your choice stays on the device, and we can't see which apps you have installed.</li>
       <li><strong>Notifications:</strong> task reminders, a morning summary and an evening planning reminder, sent by the device itself.</li>
       <li><strong>Calendar (optional):</strong> to import events as tasks. It is read only during the import and never stored by us.</li>
+      <li><strong>Reminders (optional):</strong> to import open reminders due today or tomorrow into the Inbox. They are read only on the device, during the import, and never stored by us.</li>
+      <li><strong>Focus, Siri and sharing:</strong> a Focus filter, Siri shortcuts and the share sheet let you start a block or add a task from outside the app. Everything stays on the device.</li>
       <li><strong>iCloud (optional):</strong> sync between your devices. The data stays in your iCloud account, and we have no access to it.</li>
       <li><strong>Purchases:</strong> the Pro subscription is handled entirely by Apple. We never see payment details.</li>
       <li><strong>Parent Mode:</strong> the parent code is stored only on the device, encrypted, and never sent anywhere. If the parent links their phone, only the rules and reports listed under "Remote Parent Mode" pass between them.</li>
@@ -78,6 +80,8 @@
       <li><strong>Usage access:</strong> used to count today's minutes in each app for time budgets, and to show which apps take most of your time and your 7-day screen time trend. The numbers are calculated and kept on your phone only.</li>
       <li><strong>Device admin (Parent Mode only):</strong> turned on by the parent so the app can't be uninstalled without the parent code. It is not used to wipe, lock or monitor the device, and it is turned off when Parent Mode is turned off.</li>
       <li><strong>Calendar (optional):</strong> read once on your phone when you import events as tasks.</li>
+      <li><strong>Notification access (optional):</strong> during a work block the app counts which apps sent notifications, to show one summary when the block ends. Only the app's name and the count are kept, never the content, and no notification is removed. The count is cleared at the end of the block and never leaves the phone.</li>
+      <li><strong>Do Not Disturb access (optional):</strong> to turn Do Not Disturb on when a work block starts and off when it ends.</li>
       <li><strong>Backup:</strong> your plans and settings never go through our server. If Android backup is on, your plans and settings are included in your own Google backup (and the free-lock counter in Google's Block Store), under Google's terms. We have no access to it. The parent code (stored only as a hash), its lockout and the cached subscription status are never backed up or transferred to a new device.</li>
       <li><strong>Purchases:</strong> the Pro subscription is handled by Google Play. We never see payment details.</li>
       <li><strong>Content filter (only if you turn it on):</strong> works as a local VPN that handles only website names (DNS), not your browsing content. Site names are looked up through Cloudflare for Families (1.1.1.3), which blocks adult and malicious sites, and safe search is turned on for Google, Bing, DuckDuckGo and YouTube. Page content, messages and passwords don't go through it. We don't see or store which sites you visit. Cloudflare commits not to sell this data and to delete logs within 25 hours.</li>
@@ -173,6 +177,8 @@
       <li><strong>זמן מסך:</strong> כדי שתבחר אילו אפליקציות לחסום ומתי. הבחירה נשארת על המכשיר, ואנחנו לא רואים אילו אפליקציות מותקנות אצלך.</li>
       <li><strong>התראות:</strong> תזכורות למשימות, סיכום בוקר ותזכורת ערב לתכנון. נשלחות מהמכשיר עצמו.</li>
       <li><strong>יומן (לא חובה):</strong> כדי לייבא פגישות כמשימות. היומן נקרא רק בזמן הייבוא ולא נשמר אצלנו.</li>
+      <li><strong>תזכורות (לא חובה):</strong> כדי לייבא תזכורות פתוחות להיום ולמחר אל ה-Inbox. התזכורות נקראות רק על המכשיר, בזמן הייבוא, ולא נשמרות אצלנו.</li>
+      <li><strong>מצב ריכוז, Siri ושיתוף:</strong> מסנן מצב ריכוז, קיצורי Siri ותפריט השיתוף מאפשרים להתחיל בלוק או להוסיף משימה מחוץ לאפליקציה. הכל נשאר על המכשיר.</li>
       <li><strong>iCloud (לא חובה):</strong> סנכרון בין המכשירים שלך. המידע נשאר בחשבון ה-iCloud שלך, ואין לנו גישה אליו.</li>
       <li><strong>רכישות:</strong> מנוי Pro מנוהל כולו על ידי Apple. אנחנו לא רואים פרטי תשלום.</li>
       <li><strong>מצב הורה:</strong> קוד ההורה נשמר על המכשיר בלבד, מוצפן, ולא נשלח לשום מקום. אם ההורה מחבר את הטלפון שלו, עוברים ביניהם רק הכללים והדיווחים שמפורטים בסעיף "מצב הורה מרחוק".</li>
@@ -186,6 +192,8 @@
       <li><strong>גישה לנתוני שימוש:</strong> כדי לספור כמה דקות השתמשת היום בכל אפליקציה בשביל תקציבי זמן, ולהראות אילו אפליקציות לוקחות לך הכי הרבה זמן ואת מגמת זמן המסך ב-7 הימים האחרונים. החישוב נעשה ונשמר רק בטלפון.</li>
       <li><strong>מנהל מכשיר (רק במצב הורה):</strong> ההורה מפעיל אותו כדי שאי אפשר יהיה להסיר את האפליקציה בלי קוד ההורה. הוא לא משמש למחיקה, לנעילה או למעקב אחרי המכשיר, והוא כבה כשמכבים את מצב הורה.</li>
       <li><strong>יומן (לא חובה):</strong> נקרא פעם אחת בטלפון כשמייבאים פגישות כמשימות.</li>
+      <li><strong>גישה להתראות (לא חובה):</strong> בזמן בלוק עבודה האפליקציה סופרת אילו אפליקציות שלחו התראות, כדי להציג סיכום אחד בסוף הבלוק. נשמרים רק שם האפליקציה ומספר ההתראות, לא התוכן שלהן, ושום התראה לא נמחקת. הספירה נמחקת בסוף הבלוק ולא יוצאת מהטלפון.</li>
+      <li><strong>גישה ל"נא לא להפריע" (לא חובה):</strong> כדי להדליק את המצב בתחילת בלוק עבודה ולכבות אותו בסופו.</li>
       <li><strong>גיבוי:</strong> התוכניות וההגדרות לא עוברות דרך השרת שלנו. אם גיבוי אנדרואיד מופעל, התוכניות וההגדרות נכללות בגיבוי Google שלך (ומונה הנעילות החינמיות ב-Block Store של Google), לפי התנאים של Google. אין לנו גישה אליו. קוד ההורה (שנשמר רק כגיבוב), נעילת הקוד וסטטוס המנוי השמור לא נכללים בגיבוי ולא עוברים למכשיר חדש.</li>
       <li><strong>רכישות:</strong> מנוי Pro מנוהל על ידי Google Play. אנחנו לא רואים פרטי תשלום.</li>
       <li><strong>סינון תוכן (רק אם הפעלת אותו):</strong> עובד כ-VPN מקומי שמטפל רק בשמות אתרים (DNS), לא בתוכן הגלישה. שמות האתרים נבדקים דרך Cloudflare for Families (1.1.1.3), שחוסם אתרים למבוגרים ואתרים זדוניים, ובחיפוש של Google, Bing, DuckDuckGo וב-YouTube מופעל מצב בטוח. תוכן הדפים, ההודעות והסיסמאות לא עוברים דרכו. אנחנו לא רואים ולא שומרים אילו אתרים ביקרת. Cloudflare מתחייבת לא למכור את המידע ולמחוק לוגים תוך 25 שעות.</li>
